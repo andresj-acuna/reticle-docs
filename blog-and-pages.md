@@ -47,14 +47,19 @@ email, phone and message on the other.
 Messages arrive by email at your store's address. After sending, customers see a confirmation, or
 the fields to fix if something was missing.
 
+The **Contact form** section's **Show the page's title and content** setting is on in this
+template. Turn it on in a copy of the template too, or off when you add the form under a page's own
+content; with it off, the form shows its **Heading** instead.
+
 ### Downloads page
 A page for drivers, firmware and manuals, with filter buttons by category. See
 [Downloads](sections.md#downloads) for its settings.
 
 1. In **Online Store > Pages**, create a page called *Downloads*.
 2. Set **Theme template** to *downloads*.
-3. In the theme editor, open the page and replace the three sample downloads with your own: one
-   block per product, with its category, version and file links.
+3. In the theme editor, open the page and fill in the sample download, then add one block per
+   product, with its category, version and file links. A download without a file link shows only
+   in the theme editor; until one has a link, your store says *No downloads here yet.*
 
 The page's title and text from **Online Store > Pages** aren't shown: set the heading and
 introduction in the **Downloads** section.
@@ -73,12 +78,12 @@ a link to all products and a link to the home page. It has no settings.
 
 ## Password page
 Shown while your store is password protected (**Online Store > Preferences**). It shows your logo,
-a heading, your message, an optional newsletter sign-up and a field for the password.
+a heading, your message, an optional newsletter signup and a field for the password.
 
 | Setting | What it does |
 | --- | --- |
 | **Heading** | Defaults to *Opening soon*. The message under it is set in **Online Store > Preferences**. |
-| **Show newsletter sign-up** | Lets visitors leave their email to hear when you open. |
+| **Show newsletter signup** | Lets visitors leave their email to hear when you open. |
 | **Newsletter heading** | The heading above the email field. |
 
 ## Gift card page

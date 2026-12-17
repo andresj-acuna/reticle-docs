@@ -8,6 +8,9 @@ nav_order: 4
 The header and footer appear on every page. In the theme editor, select **Header** at the top of
 the sidebar or **Footer** at the bottom.
 
+You can add a **Custom Liquid** section to either of them, and a **Newsletter** section above the
+footer. The other sections go in the page itself, between the header and the footer.
+
 ## Header
 | Setting | What it does |
 | --- | --- |
@@ -45,7 +48,7 @@ see where they are.
 | Setting | What it does |
 | --- | --- |
 | **Menu** | The links shown in the footer. Defaults to your `footer` menu. |
-| **Show newsletter sign-up** | An email field that adds subscribers to your customers, with email marketing consent. |
+| **Show newsletter signup** | An email field that adds subscribers to your customers, with email marketing consent. |
 | **Newsletter heading** | The heading above the email field. |
 | **Show social media icons** | Icons for the profiles you added in **Theme settings > Social media**. |
 | **Show Follow on Shop** | Lets customers follow your store in the Shop app. Needs Shop Pay to be turned on. |

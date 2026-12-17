@@ -17,20 +17,27 @@ them or a video behind them.
 
 | Setting | What it does |
 | --- | --- |
-| **Heading** | The page's main heading. |
+| **Heading** | The big heading. |
 | **Text** | A sentence or two under the heading. |
 | **Button label** / **Button link** | The button under the text. Leave the label empty to hide it; without a link it goes to all products. |
 | **Background video** | A short, muted loop shown behind the text. It replaces the image when both are set. |
 | **Video focus** | **Left**, **Center** or **Right**: the part kept in view when the video is cropped, on phones and narrow windows. |
 | **Image** | Shown beside the text on large screens, and under it on phones and tablets, cropped to 4:3. |
 
-The hero's heading is the page's main heading, so use one hero per page, at the top.
+As the first section of your home page, the hero's heading is the page's main heading for search
+engines and screen readers. Anywhere else (further down, or on a page that has its own title) it's
+a section heading, which looks the same. If another section comes first on your home page, its
+heading (or a featured product's title) is the main heading instead, so give that section a
+heading. The hero can't go in the header or the footer.
 
 ### Background video
 - Upload an MP4 of 5 to 15 seconds that loops without a visible jump. 1920 × 1080 is enough.
 - On computers and tablets the video fills the hero behind the text, which sits on the left half,
   so keep your product on the right side of the frame. On phones the video sits above the text,
   cropped around **Video focus**.
+- A shade in your background color keeps the text readable. It's strongest at the left edge and
+  fades out before the middle, so the end of a long line sits on little shade: keep the left side
+  of the video calm and close to your background color, and the heading short.
 - The video has no sound and no player controls. A pause button lets visitors stop it.
 - Visitors who turn off motion in their device settings, or who use a data saver, see a still
   image and can press play. The video isn't downloaded until it plays.
@@ -40,14 +47,15 @@ The hero's heading is the page's main heading, so use one hero per page, at the 
 ## Featured product
 One product with its images, price and buy buttons, on any page. It works like the main area of
 a product page: choose the **Product**, then add, remove and reorder its blocks (title, price,
-description, buy buttons, stock status, collapsible rows, text, custom Liquid and app blocks). The
+SKU, description, buy buttons, stock status, collapsible rows, text, custom Liquid and app blocks). The
 **Length** and **Width** settings draw dimension lines around the product image; see
 [Dimension lines](product-pages.md#dimension-lines).
 
 Until you choose a product, the section shows a sample product, on your live store too.
 
 ## Featured products
-A grid of product cards.
+A grid of product cards. When there are no products to show, the theme editor shows sample cards
+and your live store leaves the section out.
 
 | Setting | What it does |
 | --- | --- |
@@ -107,7 +115,8 @@ A heading, a few sentences and a button: an announcement, a story or what your s
 
 ## Video
 A video with a cover image and a play button. The player loads only when someone presses play, so
-the page stays fast.
+the page stays fast. A new Video section starts with a sample YouTube video from Shopify, to show
+how it looks: replace the link with yours.
 
 | Setting | What it does |
 | --- | --- |
@@ -143,8 +152,8 @@ theme editor, and add one FAQ section per topic.
 
 ## Newsletter
 A heading, a short text and an email field. Subscribers appear in **Customers** with email
-marketing consent. The footer has its own sign-up; use this section for a larger one on the home
-page.
+marketing consent. The footer has its own signup; use this section for a larger one on the home
+page. On a page with both, signing up in one shows the confirmation in both.
 
 ## Contact form
 A form whose messages Shopify emails to your store. On the contact page it takes the
@@ -154,7 +163,8 @@ it shows its **Heading** setting.
 ## Downloads
 Drivers, firmware and manuals for your products, with buttons to filter them by category. It's
 meant to be the main section of a downloads page (see
-[Downloads page](blog-and-pages.md#downloads-page)), so its heading is the page's main heading.
+[Downloads page](blog-and-pages.md#downloads-page)): as the page's first section, its heading is the
+page's main heading.
 
 | Setting | What it does |
 | --- | --- |
@@ -167,10 +177,10 @@ Each **Download** block is one product:
 | Setting | What it does |
 | --- | --- |
 | **Product** | The product it's for. Its image is shown beside the links. |
-| **Title** | Leave empty to use the product title. |
+| **Heading** | Leave empty to use the product title. |
 | **Category** | For example *Mice* or *Keyboards*. When there are two or more categories, buttons above the list filter by them. |
 | **Version** | The driver or firmware version, for example *2.4.1*. |
-| **Driver link** / **Manual link** | Where the files are. Leave one empty to hide its button. |
+| **Driver link** / **Manual link** | Where the files are. Leave one empty to hide its button. A download with neither shows only in the theme editor. |
 
 To host the files on Shopify, upload them in **Content > Files** and copy each file's link into the
 block.

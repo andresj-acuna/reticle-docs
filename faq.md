@@ -36,7 +36,8 @@ threshold**, and the variant stops selling at zero (**Continue selling when out 
 
 ### Pickup availability doesn't show
 Turn on local pickup for at least one location in **Settings > Shipping and delivery > Local
-pickup**, and stock the variant at that location.
+pickup**, and stock the variant at that location. A variant that's sold out at every location
+shows no pickup details.
 
 ## Store-wide
 
@@ -70,6 +71,19 @@ content**. Search for the words and type your own.
 The theme's text is in English. Add a language in **Settings > Languages**, then translate the
 theme and your content with Shopify's Translate & Adapt app. Words you don't translate show in
 English.
+
+## Known limitations
+- Products with more than 250 variants: customers can choose only among the first 250. See
+  [Variant options and color swatches](product-pages.md#variant-options-and-color-swatches).
+- The quantity field doesn't show B2B quantity rules. See [Buy buttons](product-pages.md#buy-buttons).
+- For a moment after a quantity change, prices in the cart drawer can be written in a different
+  format. See [Cart drawer](cart.md#cart-drawer).
+- On a page with two newsletter signups, signing up in one shows the confirmation in both. See
+  [Newsletter](sections.md#newsletter).
+- Some accent and background pairs stay below 4.5:1 even after the theme adjusts the accent. See
+  [Contrast notices](theme-settings.md#contrast-notices).
+- The shade behind the hero text fades out before the middle of the screen. See
+  [Background video](sections.md#background-video).
 
 ## Updates
 

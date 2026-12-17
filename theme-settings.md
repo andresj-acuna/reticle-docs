@@ -28,6 +28,10 @@ Upload logos as PNG or SVG with a transparent background, so they sit on any bac
 | **Headings** | The font for page titles, section headings, product titles, the price on the product page, cart totals, the gift card balance, FAQ questions, spec group titles, filter names, the top items of the phone menu, and your store name when there's no logo. |
 
 Both use Shopify's font library, so the fonts load from Shopify and need no license of your own.
+Each one also loads its bold, italic and bold italic styles when the family has them, so bold or
+italic words in body text and headings use the real styles instead of a browser imitation. Some
+families have no italics (Unbounded, the default heading font, is one): there, italic headings lean
+the upright letters.
 Numbers in prices and specs line up in columns in most fonts.
 
 ## Layout
@@ -55,13 +59,27 @@ readable, and shows a notice at the top of the preview (never on your live store
 - *Your accent color is hard to read as text on this background, so the theme uses an adjusted
   version for text, links and focus outlines.* Buttons and other fills keep your exact accent; only
   text-sized uses are lightened or darkened. If you'd rather keep your exact color everywhere,
-  choose a brighter accent on a dark background, or a darker one on a light background.
+  choose a brighter accent on a dark background, or a darker one on a light background. The
+  adjustment has a limit: a very pale accent on a light background, a very dark one on a dark
+  background, or any accent on a mid-gray background can stay below 4.5:1. If links still look
+  hard to read, change the accent or the background the same way.
 - *Secondary text is below 4.5:1 on this background.* Choose a text color with more contrast with
   the background.
 - *Text on the accent is below 4.5:1.* Choose a darker or lighter **Text on accent**.
 
 Accents that work well on the default black background: green #39FF6A, cyan #00E1FF, amber
 #FFB020, violet #A57BFF (the default), magenta #FF3DCB and red #FF4D4D.
+
+## Color swatches
+| Setting | What it does |
+| --- | --- |
+| **Show on product pages** | A dot with each color or pattern beside the value's name in the buy buttons. Off, the values show their names only. |
+| **Show on product cards** | A row of dots under the price on product cards (up to five, then *+3* for the rest). Off, cards show no dots. |
+
+Swatches come from a Color option connected to a category metafield; see
+[Variant options and color swatches](product-pages.md#variant-options-and-color-swatches). Turning
+them off here keeps that connection, so filters and other themes can still use it. Filters show
+swatches when the filter's display is set to swatches in the Search & Discovery app.
 
 ## Social media
 Add the full address of each profile: **Instagram**, **TikTok**, **YouTube**, **Twitch**,

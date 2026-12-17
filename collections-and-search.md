@@ -6,16 +6,24 @@ nav_order: 7
 # Collections and search
 
 ## Collection page
-A collection page shows the collection's title and description, its filters and sorting, and its
+A collection page shows the collection's title, description and image, its filters and sorting, and its
 products as a grid of cards. Each card shows the product image, title, price (*From $49* when
-variants have different prices) and unit price.
+variants have different prices), the compare-at price struck through when the product is on sale,
+the unit price, and *Sold out* when no variant can be bought. The price, compare-at price and unit
+price all belong to one variant: the cheapest one in stock (or the cheapest, when none is), so a
+card never shows one size's price with another size's sale or unit price. When a product's color option has
+swatches set in the admin (see [Variant options and color swatches](product-pages.md#variant-options-and-color-swatches)), the card also
+shows a dot for each color. A collection with no products says
+so and links to the rest of your catalog; when filters leave no products, it offers **Clear all**.
 
 | Setting | What it does |
 | --- | --- |
 | **Products per page** | From 6 to 36. Page links appear under the grid when there are more. |
+| **Show collection image** | The collection's image beside the title on large screens, under it on phones. On by default. |
 
-Write the collection's description in **Products > Collections**. It appears under the title, so
-keep it to a few lines.
+Write the collection's description and add its image in **Products > Collections**. The description
+appears under the title, so keep it to a few lines. The image is cropped to a 3:2 landscape shape;
+set its focal point in the admin to choose what stays in view.
 
 ## Filters and sorting
 Filters appear in a sidebar on large screens, and behind a **Filters** button above the products
@@ -32,6 +40,11 @@ theme:
    product type, vendor, tags, a product option (such as Color or Switch type) or a metafield (such
    as one of your [spec metafields](product-pages.md#technical-specs)).
 3. Save, and drag the filters into the order you want.
+
+Filters apply as soon as a customer picks them, without reloading the page. A price range applies
+when the customer presses Enter or moves on from the price fields, so it isn't applied halfway
+through typing. While a price range is applied, each card shows the lowest price within it: a gift
+card sold at $10, $25, $50 and $100 shows *From $50* when the range is $50 to $100.
 
 A **Color** filter shows swatches when its source is the Color category metafield and you turn on
 swatches for it in the app. See [Variant options and color swatches](product-pages.md#variant-options-and-color-swatches).
