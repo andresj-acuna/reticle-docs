@@ -12,8 +12,8 @@ nav_order: 10
   closes menus, dialogs and the cart drawer, and focus returns to the button that opened them.
 - **Screen readers.** Buttons and fields have names, and changes that happen without reloading
   the page are announced: an item added to the cart, the number of results after filtering, the
-  price and availability of the chosen variant. On sale, the sale price and the regular price are
-  both named.
+  price and availability of the chosen variant, and its unit price when it changes (for products
+  sold by weight or volume). On sale, the sale price and the regular price are both named.
 - **Contrast.** Text meets the WCAG 2.2 AA contrast level on the default colors, and the theme
   editor warns you when your colors fall below it. See [Contrast notices](theme-settings.md#contrast-notices).
 - **Touch targets.** Buttons, menu items and form controls are at least 44 px tall, and every

@@ -37,6 +37,12 @@ move into it.
 The header marks the item for the page the customer is on, including its parent, so customers can
 see where they are.
 
+### Store name
+Without a logo (**Theme settings > Logo**), the header shows your store name. On phones and
+tablets, when the name doesn't fit beside the search, account and cart icons, the icons move to a
+second row under it, so the name keeps its size and its words stay whole. A single word too long
+for the screen breaks onto the next line.
+
 ### Search, account and cart
 - **Search** opens a search dialog with suggestions for products, collections, articles and pages
   as customers type. See [Collections and search](collections-and-search.md).

@@ -12,7 +12,7 @@ Theme settings apply to the whole store. In the theme editor, open them with the
 | Setting | What it does |
 | --- | --- |
 | **Logo image** | Shown in the header, on the password page and on the gift card page. Without a logo, the store name is shown. Any shape works: wide, square or tall. |
-| **Logo width** | The largest width, from 50 to 300 px. Tall or square logos are limited by the header height instead. |
+| **Logo width** | The largest width, from 50 to 300 px, for the mobile logo too. An image narrower than that shows at its own width, not enlarged. Tall or square logos are limited by the header height instead. |
 | **Mobile logo** | Optional. Shown in the header on screens narrower than 750 px instead of the logo, such as your symbol without the name. Square or wide images work best. |
 
 Upload logos as PNG or SVG with a transparent background, so they sit on any background color.
@@ -33,6 +33,11 @@ italic words in body text and headings use the real styles instead of a browser 
 families have no italics (Unbounded, the default heading font, is one): there, italic headings lean
 the upright letters.
 Numbers in prices and specs line up in columns in most fonts.
+
+While the fonts load, text shows in a font already on the device. With the defaults, Schibsted
+Grotesk for body text and Unbounded Bold for headings, that font is sized to the real one's widths
+and line heights, so most lines stay where they are when the real font arrives; a nearly full line
+can still wrap differently. Other fonts get the device's plain font while they load.
 
 ## Layout
 | Setting | What it does |
@@ -74,7 +79,7 @@ Accents that work well on the default black background: green #39FF6A, cyan #00E
 | Setting | What it does |
 | --- | --- |
 | **Show on product pages** | A dot with each color or pattern beside the value's name in the buy buttons. Off, the values show their names only. |
-| **Show on product cards** | A row of dots under the price on product cards (up to five, then *+3* for the rest). Off, cards show no dots. |
+| **Show on product cards** | The colors under the price on product cards (up to five, then *+3* for the rest), which customers can choose: the card's photo, price and link follow the chosen color. Off, cards show no colors. |
 
 Swatches come from a Color option connected to a category metafield; see
 [Variant options and color swatches](product-pages.md#variant-options-and-color-swatches). Turning

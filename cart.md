@@ -38,6 +38,13 @@ The cart page shows the same items in more room, plus the order note and the exp
 buttons (Shop Pay, Apple Pay and others, depending on your payment settings). Customers change
 quantities or the note and press **Update cart**; **Checkout** saves them too.
 
+The page saves any quantity, even more than you have in stock. When it does, the item says so,
+for example *Only 2 available.*, and a note under the title says checkout will lower it to what's
+available. The item's quantity counts every line of it in the cart (the same product with
+different details, such as an engraving, is a line of its own). There's no warning for products
+that don't track inventory or that keep selling when out of stock (**Continue selling when out of
+stock** on the product's variants).
+
 | Setting | What it does |
 | --- | --- |
 | **Show order note** | A text field for instructions, such as a gift message or a delivery note. You see the note on the order in your admin. |

@@ -80,8 +80,10 @@ To show colors as swatches:
 2. In **Variants**, connect the **Color** option to that category metafield. Its values become
    color entries you can edit once and reuse across products.
 3. Each entry has a color, or an image for patterns. The theme shows it as a dot beside the value's
-   name, on the product page and in filters. Product cards show a row of these dots (up to five, then
-   *+3* for the rest) when the product comes in two or more of them.
+   name, on the product page and in filters. Product cards show these colors under the price (up to
+   five, then *+3* for the rest) when the product comes in two or more of them, and customers can
+   choose one there: the card's photo, price and link follow it. See
+   [Collections and search](collections-and-search.md#collection-page).
 
 To use your own image for a swatch (a camo or marble pattern, a fabric):
 1. In your admin, go to **Content > Metaobjects** and open **Color**.

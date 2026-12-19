@@ -13,7 +13,12 @@ the unit price, and *Sold out* when no variant can be bought. The price, compare
 price all belong to one variant: the cheapest one in stock (or the cheapest, when none is), so a
 card never shows one size's price with another size's sale or unit price. When a product's color option has
 swatches set in the admin (see [Variant options and color swatches](product-pages.md#variant-options-and-color-swatches)), the card also
-shows a dot for each color. A collection with no products says
+shows its colors under the price (up to five, then *+3* for the rest), with a ring around the one
+in the photo. Choosing another color, with a click, a tap or the arrow keys, keeps the customer on
+the page: the photo fades to that color's, the price and *Sold out* follow, and the card's link
+opens the product page on that color. A color with sizes keeps the size already shown when it's
+in stock in the new color, or takes its cheapest size in stock. A variant without its own image
+shows the product's main image. A collection with no products says
 so and links to the rest of your catalog; when filters leave no products, it offers **Clear all**.
 
 | Setting | What it does |
